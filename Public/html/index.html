@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+<body class="d-flex justify-content-center align-items-center vh-100 flex-column">
+    <h1>Piedra - Papel - Tijera - Lagarto - Spock</h1>
+    <div class="d-flex">
+        <div class="emoji"><button id="piedra">🪨</button></div>
+        <div class="emoji"><button id="papel">🧻</button></div>
+        <div class="emoji"><button id="tijera">✂️</button></div>
+        <div class="emoji"><button id="lagarto">🦎</button></div>
+        <div class="emoji"><button id="spock">🖖</button></div>
+    </div>
+    <h3 id="resultado">Let's play</h3>
+    <div class="border-play d-flex">
+        <div class="emoji" id="userResponse"></div>
+        <div class="d-flex justify-content-center align-items-center">VS</div>
+        <div class="emoji" id="pcResponse"></div>
+    </div>
+    <div class="d-flex flex-column fs-4 border-play">
+        <div class="d-flex">
+            <div class="mx-5">Wins: <span id="win"></span> </div> 
+            <div class="mx-5">Lose: <span id="lose"></span> </div> 
+            <div class="mx-5">Draw: <span id="draw"></span> </div>
+        </div>
+        <div class="d-flex justify-content-center align-items-center">
+            <button class="btn btn-dark mt-2 " id="btnPlayAgain">Play again</button>
+        </div>
+    </div>
+    <script type="module" src="../js/main.js"></script>
+</body>
+</html>
